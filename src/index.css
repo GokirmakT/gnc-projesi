@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Greycliff CF";
+  src: url("/src/assets/fonts/fonnts.com-Greycliff_CF_Bold.ttf");
+  font-weight: 700; 
+}
+
+@font-face {
+  font-family: "Greycliff CF";
+  src: url("/src/assets/fonts/fonnts.com-Greycliff_CF_Regular.ttf");
+  font-weight: 400; 
+}
+
+@font-face {
+  font-family: "Greycliff CF";
+  src: url("/src/assets/fonts/fonnts.com-Greycliff_CF_Medium.ttf");
+  font-weight: 500; 
+}
+
+@import "tailwindcss";
+
+@theme{
+  --font-Greycliff: 'Greycliff CF', "sans-serif";
+}
+
+body, html {
+ height: 100%;
+}
+
+#root {
+  height: 100%;
+}
