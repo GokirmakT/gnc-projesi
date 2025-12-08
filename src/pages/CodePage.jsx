@@ -5,29 +5,26 @@ function CodePage() {
   return (
     <div className="flex flex-col items-center min-h-screen bg-white mt-[40px] px-4">
 
-      {/* ICON */}
+      
       <img 
         src="/circle_icon2.png" 
         alt="icon" 
         className="w-[100px] h-[100px] mb-[20px]"
       />
 
-      {/* BAŞLIK */}
+      
       <h1 className=" font-Greycliff text-[20px] font-bold text-[#332F33] text-center">
         Hediyelerin Hazır!
       </h1>
 
-      {/* AÇIKLAMA */}
+      
       <p className=" font-Greycliff text-[14px] text-[#332F33] text-center w-[343px] mt-[10px]">
         GNÇ pakete özel 3 hediyen aşağıda. Kodları kopyalayıp ilgili markalarda kullanabilirsin.
       </p>
 
-      {/* KARTLAR (şimdilik boş bölüm) */}
       <div className="w-full mt-6 flex flex-col items-center">
-        {/* Buraya birazdan kartları ekleyeceğiz */}
       </div>
 
-      {/* KARTLAR */}
       <div className="w-full flex flex-col items-center mb-[16px] gap-4">
 
         <GiftCard
